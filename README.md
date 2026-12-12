@@ -4,6 +4,8 @@
 
 [English](README.en.md) · MIT · DSH `0.2.2-rc.1+` / Web · 当前版本 `0.1.3`
 
+[GitHub 仓库](https://github.com/Voidja/dsh-next-footer) · [v0.1.3 Release](https://github.com/Voidja/dsh-next-footer/releases/tag/v0.1.3)
+
 ## 它做什么
 
 - 只在最终回答结束后出现，不挡正文、不打断阅读。
@@ -34,7 +36,7 @@
 
 ### 给别人安装
 
-1. 在本项目目录执行 `npm pack`，得到 `dsh-next-footer-0.1.3.tgz`。
+1. 在本项目目录执行 `npm pack`，得到 `dsh-next-footer-0.1.3.tgz`；或直接从 [v0.1.3 Release](https://github.com/Voidja/dsh-next-footer/releases/tag/v0.1.3) 下载同名 tgz。
 2. 把 tgz 发给对方，在对方的 DSH 插件管理里选择“安装本地包/从文件安装”，指向这个 tgz；如果当前 DSH 只接受包名，可以把 tgz 放到对方 profile 的 `node_modules` 同目录后用 `npm install --omit=peer /path/to/dsh-next-footer-0.1.3.tgz`，再在 `cordis.patch.yml` 里加 `insert: [{ id: next-footer, name: dsh-next-footer }]`。
 3. 对方需要 DSH `0.2.2-rc.1` 以上、Web 客户端；安装后刷新页面。插件不写业务数据，不依赖本机的 E 盘路径、模型或 ComfyUI。
 4. 卸载：从 profile 的 `node_modules` 删掉 `dsh-next-footer`，并移除 patch 里的 `next-footer` 条目。
