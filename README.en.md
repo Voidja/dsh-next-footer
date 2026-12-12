@@ -8,6 +8,8 @@ Click it and the text is placed in the composer. **It never sends for you.** No 
 
 [中文说明](README.md)
 
+[GitHub repository](https://github.com/Voidja/dsh-next-footer) · [v0.1.3 release](https://github.com/Voidja/dsh-next-footer/releases/tag/v0.1.3)
+
 ## What it does
 
 - Renders in DSH's `conversation.chat.turnTail` slot, so it appears after the final answer of a turn, not after every streaming chunk.
@@ -28,7 +30,7 @@ Click it and the text is placed in the composer. **It never sends for you.** No 
 
 ## Install (recommended: local package)
 
-1. Build or download `dsh-next-footer-0.1.3.tgz`.
+1. Build or download `dsh-next-footer-0.1.3.tgz` (the [v0.1.3 release](https://github.com/Voidja/dsh-next-footer/releases/tag/v0.1.3) has it).
 2. In DSH, open **Plugin Manager → install from local package/file** and select the tgz.
 3. Enable the `next-footer` entry and refresh the page.
 4. If the UI does not offer a local-file install, use the manual path below.
